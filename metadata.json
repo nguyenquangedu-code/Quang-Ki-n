@@ -1,0 +1,6 @@
+{
+  "name": "Hội Nhập EN",
+  "description": "Ứng dụng học tiếng Anh giao tiếp và hội nhập tương tác với Gemini AI: luyện nghe TTS, luyện nói & đóng vai hội thoại, và luyện ngữ pháp ứng dụng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Hội Nhập EN</string>
+    <string name="app_subtitle">Tiếng Anh giao tiếp &amp; hội nhập</string>
+    <string name="tab_listening">Luyện nghe</string>
+    <string name="tab_speaking">Luyện nói</string>
+    <string name="tab_grammar">Ngữ pháp</string>
+    <string name="progress_button_desc">Xem bảng theo dõi tiến độ học tập</string>
+    <string name="custom_unit_button">Nội dung riêng</string>
+    <string name="custom_unit_title">Tùy chỉnh nội dung / Từ vựng Unit</string>
+    <string name="custom_unit_hint">Dán đoạn hội thoại, danh sách từ vựng hoặc ghi chú của bài học bạn đang theo học...</string>
+    <string name="progress_sheet_title">Bảng theo dõi tiến độ</string>
+    <string name="completed_lessons">Bài đã hoàn thành</string>
+    <string name="average_score">Điểm trung bình</string>
+    <string name="clear_progress">Đặt lại tiến độ</string>
+    <string name="level_basic">Cơ bản</string>
+    <string name="level_intermediate">Trung cấp</string>
+    <string name="level_advanced">Nâng cao</string>
+    <string name="accent_us">Anh - Mỹ (US)</string>
+    <string name="accent_uk">Anh - Anh (UK)</string>
+    <string name="generate_listening_btn">Tạo bài luyện nghe mới</string>
+    <string name="show_transcript">Hiện lời thoại &amp; dịch</string>
+    <string name="hide_transcript">Ẩn lời thoại</string>
+    <string name="submit_answers">Nộp bài &amp; chấm điểm</string>
+    <string name="mode_shadowing">Đọc theo mẫu</string>
+    <string name="mode_roleplay">Đóng vai hội thoại</string>
+    <string name="tap_to_speak">Nhấn để nói</string>
+    <string name="listening_mic">Đang nghe... Nhấn để dừng</string>
+    <string name="text_fallback_hint">Nhập câu trả lời tiếng Anh của bạn tại đây...</string>
+    <string name="send_answer">Gửi đánh giá</string>
+    <string name="generate_grammar_btn">Tạo bộ bài tập ngữ pháp</string>
+    <string name="retry">Thử lại</string>
+</resources>
